@@ -10,7 +10,7 @@ package padraocomposite;
  */
 public class PadraoComposite {
 
-     public static void main(String[] args) {
+    public static void main(String[] args) {
         Produto cooler = new Produto("Cooler Gamer", 250);
         Produto memoria = new Produto("Memória RAM 16GB", 400);
         Produto mouse = new Produto("Mouse RGB", 150);
@@ -21,10 +21,13 @@ public class PadraoComposite {
         Departamento hardware = new Departamento("Hardware");
         Departamento perifericos = new Departamento("Periféricos");
         Departamento games = new Departamento("Games");
+        Departamento componentes = new Departamento("Componentes");
 
         // Adicionando produtos
-        hardware.adicionar(cooler);
-        hardware.adicionar(memoria);
+        componentes.adicionar(cooler);
+        componentes.adicionar(memoria);
+
+        hardware.adicionar(componentes);
 
         perifericos.adicionar(mouse);
         perifericos.adicionar(teclado);
@@ -43,5 +46,5 @@ public class PadraoComposite {
 
         System.out.println("\nValor total da loja: R$ " + loja.getPreco());
     }
-    
+
 }
